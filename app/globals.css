@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
+  --font-body: var(--font-tajawal), "Segoe UI", Tahoma, sans-serif;
+
+  /* Brand blue scale (primary #1769B5) */
+  --color-brand-50: #eef5fb;
+  --color-brand-100: #d9e9f7;
+  --color-brand-200: #b6d6ef;
+  --color-brand-300: #84bce3;
+  --color-brand-400: #4c99d4;
+  --color-brand-500: #2a7fc9;
+  --color-brand-600: #1769b5;
+  --color-brand-700: #13578f;
+  --color-brand-800: #104774;
+  --color-brand-900: #0b3558;
+
+  /* Dark ink (headings) */
+  --color-ink-900: #0a2a4a;
+  --color-ink-800: #12365c;
+
+  /* Green: delivery / positive only */
+  --color-fresh-50: #ecf9f2;
+  --color-fresh-500: #1e9e5a;
+  --color-fresh-600: #178a4c;
+
+  /* Red: offers / discounts only */
+  --color-offer-50: #fdeeec;
+  --color-offer-500: #e23a3a;
+  --color-offer-600: #c92e2e;
+
+  --color-surface: #f5f8fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: #33475b;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* إزاحة أقسام للروابط الداخلية حتى لا تختفي العناوين تحت الهيدر الثابت */
+section[id] {
+  scroll-margin-top: 88px;
+}
